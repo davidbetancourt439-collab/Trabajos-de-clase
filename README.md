@@ -1,6 +1,9 @@
 # Trabajos de clase · David Betancourt
 
-Mis trabajos de Estructuras de Datos, Programación Orientada a Objetos / Paradigmas y Física del segundo semestre de 2026 (Politécnico Grancolombiano). Java y Python.
+Mis trabajos de Fundamentos de Programación, Estructuras de Datos, Programación Orientada a Objetos / Paradigmas y Física del segundo semestre de 2026 (Politécnico Grancolombiano). Java y Python.
+
+## Fundamentos de Programación (Java)
+Ejercicios básicos en `Fundamentos_Programacion/`: condicionales, ciclos, métodos, matrices, un juego de trivia y similitud de documentos (Java y Python).
 
 ## Estructuras de Datos (Java)
 | Carpeta | Tema | Estado |
@@ -21,6 +24,7 @@ Mis trabajos de Estructuras de Datos, Programación Orientada a Objetos / Paradi
 | `03_constructores_taller1` | Taller 1: constructores vacío, parametrizado, sobrecarga | Compila |
 | `04_proyecto_personas_mvc` | Estudiante / Docente / Administrativo con modelo-vista-control y colas | Compila |
 | `05_herencia_parcial` | Herencia, parcial de Paradigmas 2 | Compila |
+| `06_figuras_geometricas` | Clase abstracta y polimorfismo con figuras | Compila |
 
 Cada carpeta tiene la versión final y su propio README. Las versiones viejas y borradores quedaron en `_versiones_anteriores/`.
 
