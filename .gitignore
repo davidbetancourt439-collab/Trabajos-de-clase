@@ -1,0 +1,15 @@
+# Java compilado
+*.class
+out/
+build/
+dist/
+
+# NetBeans
+nbproject/private/
+
+# Python
+__pycache__/
+
+# Sistema
+.DS_Store
+Thumbs.db
